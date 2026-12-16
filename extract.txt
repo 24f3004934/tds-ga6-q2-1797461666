@@ -1,0 +1,1 @@
+Automated instructions and script for extracting exact revenue from interactive chart and publishing report.json.
